@@ -1,8 +1,14 @@
 num_spikes = 1000;
 for (i = 0; i < num_spikes; i++) {
-	place_things(SpikeObject, true);
-	place_things(FireObject, true);
-	if (i % 10 = 0) {
+	place_things(SmallSpikeObject, true);
+	if (i % 3 == 0) {
+		place_things(FireObject, true);
+		place_things(SpikeObject, true);
+	}
+	if (i % 5 == 0) {
+		place_things(PortalObject, false);
+	}
+	if (i % 10 == 0) {
 		place_things(PlatformObject, false);
 	}
 }
@@ -18,7 +24,7 @@ function not_too_many_obstacles(xx, yy, obj) {
 }
 
 function place_things(obj, booleam) {
-	xx = irandom_range(0, 10) * 32;
+	xx = irandom_range(0, 15) * 32;
 	yy = irandom_range(5, 2160) * 32;
 	if (booleam == true) {
 		obj2 = ObjectDamage;

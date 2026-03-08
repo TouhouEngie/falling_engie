@@ -1,0 +1,1 @@
+draw_text(10, 10, int64(EngieObject.current_score));

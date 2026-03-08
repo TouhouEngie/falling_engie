@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"FIreObject",
+  "%Name":"FireObject",
   "eventList":[],
   "managed":true,
-  "name":"FIreObject",
+  "name":"FireObject",
   "overriddenProperties":[],
   "parent":{
     "name":"Falling Fellow",
